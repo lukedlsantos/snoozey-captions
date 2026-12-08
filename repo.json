@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-captions",
+  "description": "Claude skill: write Instagram captions around the '... more' cut, plus TikTok, Shorts, X and Threads versions.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "captions",
+    "copywriting",
+    "content-creation",
+    "social-media"
+  ]
+}
